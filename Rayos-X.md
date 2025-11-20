@@ -7,3 +7,17 @@
 ## Dispersión
 
 ## Absorción
+
+# Detector Digital
+
+# Cristales centelleantes
+
+# Película Óptica
+
+# Formación de la imagen
+
+# Distorción geométrica
+
+# Aplicaciones clínicas
+
+# Técnicas de Procesamiento
