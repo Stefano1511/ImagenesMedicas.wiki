@@ -20,4 +20,4 @@
 
 # Aplicaciones clínicas
 
-# Técnicas de Procesamiento
+# Aplicaciones de procesamiento de Imágenes
